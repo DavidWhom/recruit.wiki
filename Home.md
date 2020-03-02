@@ -1,1 +1,1 @@
-Welcome to the recruit wiki!
+- [部署说明文档](https://github.com/DavidWhom/recruit/wiki/%E9%83%A8%E7%BD%B2%E8%AF%B4%E6%98%8E%E6%96%87%E6%A1%A3)
